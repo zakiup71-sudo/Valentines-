@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      width: 90%;
+      max-width: 400px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+    h1 { color: #e63946; }
+    p { color: #444; line-height: 1.6; }
+    button {
+      background: #e63946;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    #letter { display: none; margin-top: 15px; }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Happy Valentine’s Day ❤️</h1>
+  <p>I made this just for you.</p>
+  <button onclick="showLetter()">Open my letter 💌</button>
+
+  <div id="letter">
+    <p>
+      My love,<br><br>
+      Even with distance, my heart is always with you.
+      You are my smile, my comfort, and my favorite person.
+      <br><br>
+      I can’t wait for the day we’re together.
+      <br><br>
+      Yours ❤️<br>
+      Zakaria
+    </p>
+  </div>
+</div>
+
+<script>
+  function showLetter() {
+    document.getElementById("letter").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
